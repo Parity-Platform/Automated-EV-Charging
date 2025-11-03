@@ -99,7 +99,7 @@ Note that the annotated images isn't in a constant feed.
 ## Important notes
 
 * Always build and source before you launch the simulation or run the nodes
-* You can edit the .bashrc with nano or vim. To install the just type:
+* You can edit the .bashrc with nano or vim. To install them just type:
 ```
 sudo apt install nano
 ```
